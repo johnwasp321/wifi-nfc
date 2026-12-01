@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>AutoJoin</key>
+            <true/>
+            <key>EncryptionType</key>
+            <string>WPA</string>
+            <key>Password</key>
+            <string>cakfss5Eshzknfgn</string>
+            <key>PayloadDescription</key>
+            <string>Configures Wi-Fi access for VM6206490.</string>
+            <key>PayloadDisplayName</key>
+            <string>VM6206490 Wi-Fi</string>
+            <key>PayloadIdentifier</key>
+            <string>com.github.pages.wifi.vm6206490.wifi</string>
+            <key>PayloadType</key>
+            <string>com.apple.wifi.managed</string>
+            <key>PayloadUUID</key>
+            <string>6D784F42-0E94-4DA8-9902-50A7A6B72211</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>SSID_STR</key>
+            <string>VM6206490</string>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Wi-Fi configuration profile for VM6206490.</string>
+    <key>PayloadDisplayName</key>
+    <string>VM6206490 Wi-Fi</string>
+    <key>PayloadIdentifier</key>
+    <string>com.github.pages.wifi.vm6206490</string>
+    <key>PayloadOrganization</key>
+    <string>Wi-Fi Configuration</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>FE6F3C1A-60D1-45C1-9CE2-0D1BB0DB8C80</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Connect to VM6206490 Wi-Fi</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f5f7fb;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; }
+    main { width: min(100%, 600px); margin: 0 auto; }
+    .card {
+      background: #fff;
+      border: 1px solid #e3e8f0;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 28px rgb(23 32 51 / 5%);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 6vw, 2.2rem); }
+    h2 { margin: 0 0 14px; font-size: 1.2rem; }
+    p { line-height: 1.55; color: #46536a; }
+    .network-details { display: grid; gap: 14px; margin: 20px 0; }
+    .detail {
+      padding: 14px;
+      background: #f5f7fb;
+      border-radius: 12px;
+      overflow-wrap: anywhere;
+    }
+    .label {
+      display: block;
+      margin-bottom: 5px;
+      color: #59677e;
+      font-size: .85rem;
+      font-weight: 600;
+    }
+    .value { font-size: 1.05rem; font-weight: 650; user-select: all; }
+    .button {
+      display: inline-block;
+      width: 100%;
+      padding: 14px 18px;
+      border: 0;
+      border-radius: 12px;
+      background: #1463e8;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font: inherit;
+      font-weight: 700;
+    }
+    .button:focus-visible { outline: 3px solid #91b9ff; outline-offset: 3px; }
+    ol { margin: 0; padding-left: 22px; color: #46536a; line-height: 1.7; }
+    .note { font-size: .92rem; }
+    @media (min-width: 520px) {
+      body { padding-top: 48px; }
+      .card { padding: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Connect to Wi-Fi</h1>
+      <p>On iPhone or iPad, download the profile below. On Android, use the network details to connect manually.</p>
+
+      <div class="network-details" aria-label="Wi-Fi network details">
+        <div class="detail">
+          <span class="label">Network name (SSID)</span>
+          <span class="value">VM6206490</span>
+        </div>
+        <div class="detail">
+          <span class="label">Password</span>
+          <span class="value">cakfss5Eshzknfgn</span>
+        </div>
+        <div class="detail">
+          <span class="label">Security</span>
+          <span class="value">WPA2</span>
+        </div>
+      </div>
+
+      <a class="button" href="wifi.mobileconfig" download="wifi.mobileconfig">Download iOS Wi-Fi Profile</a>
+      <p class="note">Tapping an NFC tag programmed with this page's URL opens this page; it does not automatically connect every device.</p>
+    </section>
+
+    <section class="card">
+      <h2>Install on iPhone or iPad</h2>
+      <ol>
+        <li>Tap <strong>Download iOS Wi-Fi Profile</strong> and allow the download.</li>
+        <li>Open <strong>Settings</strong> and tap <strong>Profile Downloaded</strong>. If it is not shown, go to <strong>Settings → General → VPN &amp; Device Management</strong>.</li>
+        <li>Tap the Wi-Fi profile, then tap <strong>Install</strong> and follow the prompts.</li>
+        <li>After installation, your device can join <strong>VM6206490</strong>.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Connect on Android</h2>
+      <p>Open Wi-Fi settings, select or add <strong>VM6206490</strong>, choose <strong>WPA2</strong> if prompted, and enter the password shown above. Android NFC Wi-Fi handoff depends on the phone and NFC tag format; this page's URL alone only opens the page.</p>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const userAgent = navigator.userAgent || "";
+      const isAppleMobileDevice =
+        /iPhone|iPad|iPod/i.test(userAgent) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+      if (isAppleMobileDevice) {
+        window.location.replace("wifi.mobileconfig");
+      }
+    })();
+  </script>
+</body>
+</html>
